@@ -279,12 +279,17 @@ footer a:hover{text-decoration:underline}
 
 <footer><div class="wrap">
   © <span id="yr"></span> doepic.ai · <span data-i="foot">Сделано с душой</span><br>
-  <span style="display:inline-block;margin-top:8px"><a href="https://www.instagram.com/doepic.ai" rel="me noopener" target="_blank">Instagram</a><a href="https://github.com/doepicai">GitHub</a><a href="https://www.linkedin.com/in/arsenik/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://aybben.doepic.ai">AybBen</a><a href="https://wokok.doepic.ai">Wokok Box</a><a href="#top" data-i="up">Наверх ↑</a></span>
+  <span style="display:inline-block;margin-top:8px"><a href="https://www.instagram.com/doepic.ai" rel="me noopener" target="_blank">Instagram</a><a href="https://github.com/doepicai">GitHub</a><a href="https://www.linkedin.com/in/arsenik/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://aybben.doepic.ai">AybBen</a><a href="https://lanthro.doepic.ai">Lanthro</a><a href="https://wokok.doepic.ai">Wokok Box</a><a href="#top" data-i="up">Наверх ↑</a></span>
 </div></footer>
 
 <script>
 /* ============ ПРОЕКТЫ: добавляйте сюда ============ */
 const PROJECTS=[
+ {name:"Lanthro",year:"2026",image:"img/lanthro.webp",release:"doepicai/lanthro-site",
+  tags:["Philosophy","Mini-games","Wiki","Android"],
+  ru:"Философия в 77 казуальных мини-играх: 20 залов от античности до XX века, Вики с 45 портретами мыслителей, Арсенал идей и открытый словарь.",
+  en:"Philosophy in 77 casual mini-games: 20 halls from antiquity to the 20th century, a 45-thinker digital-painting Wiki, an Arsenal of ideas, and an open glossary.",
+  links:[{ru:"Открыть сайт",en:"Open site",href:"https://lanthro.doepic.ai",primary:true}]},
  {name:"AybBen",year:"2026",image:"img/aybben.webp",release:"doepicai/aybben-site",
   tags:["Armenian","Mini-games","Android","Windows","iOS"],
   ru:"Современный армянский в коротких мини-играх: алфавит Маштоца, живые слова и фразы, озвучка и словарь с повторениями. На русском и английском.",
@@ -296,7 +301,7 @@ const PROJECTS=[
   en:"Formerly Wokok VPN. Your own VPN, tunnels, deploys, tracking checks and scam protection in one app. Early release: the new features are still being tested.",
   links:[{ru:"Открыть сайт",en:"Open site",href:"https://wokok.doepic.ai",primary:true},{ru:"Код",en:"Code",href:"https://github.com/arsenikt/WokokVPN-App"}]}
 ];
-const FEEDS=[{name:"AybBen",repo:"doepicai/aybben-site"},{name:"Wokok Box",repo:"arsenikt/WokokVPN-App"},{name:"Wokok для Chrome",en:"Wokok for Chrome",repo:"arsenikt/WokokVPN-Chrome"}];
+const FEEDS=[{name:"Lanthro",repo:"doepicai/lanthro-site"},{name:"AybBen",repo:"doepicai/aybben-site"},{name:"Wokok Box",repo:"arsenikt/WokokVPN-App"},{name:"Wokok для Chrome",en:"Wokok for Chrome",repo:"arsenikt/WokokVPN-Chrome"}];
 const I={
 ru:{nav_w:"Проекты",nav_u:"Новости",nav_c:"Связаться",tag:"Личная витрина проектов",h1a:"Делаю штуки,",h1b:"которыми приятно пользоваться",sub:"Приложения, сервисы и эксперименты. Открытый код, без трекеров.",cta1:"Смотреть проекты",m1:"проекта",m2:"платформ",m3:"трекеров",k_w:"Проекты",w_h:"Избранное",k_u:"Новости",u_h:"Последние релизы",k_c:"Контакты",c_h:"Связаться",foot:"Сделано с душой",up:"Наверх ↑",loading:"Загружаю…",none:"Релизов пока нет"},
 en:{nav_w:"Work",nav_u:"Updates",nav_c:"Contact",tag:"Personal project showcase",h1a:"I make things",h1b:"that feel good to use",sub:"Apps, services and experiments. Open source, no trackers.",cta1:"See projects",m1:"projects",m2:"platforms",m3:"trackers",k_w:"Work",w_h:"Selected",k_u:"Updates",u_h:"Latest releases",k_c:"Contact",c_h:"Get in touch",foot:"Made with heart",up:"Back to top ↑",loading:"Loading…",none:"No releases yet"}};
