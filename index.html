@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>doepic.ai: цифровые вещи, которыми приятно пользоваться</title>
-<meta name="description" content="doepic.ai — личная витрина проектов: приложения, сервисы и эксперименты. Открытый код, без трекеров.">
+<title>doepic.ai — приложения, игры и инструменты</title>
+<meta name="description" content="doepic.ai — приложения, игры и инструменты. Открытый код, без трекеров.">
 <meta property="og:title" content="doepic.ai">
 <meta property="og:description" content="Приложения, сервисы и эксперименты. Открытый код, без трекеров.">
 <meta property="og:image" content="https://doepic.ai/img/social.jpg">
@@ -123,7 +123,16 @@ nav a.l:hover{color:var(--ink);background:rgba(255,241,238,.1)}
 .eyebrow i{width:7px;height:7px;border-radius:50%;background:#3cffae;background:var(--coral);box-shadow:0 0 0 0 rgba(255,142,128,.6);animation:ping 2.4s infinite}
 @keyframes ping{70%,100%{box-shadow:0 0 0 10px rgba(255,142,128,0)}}
 h1{font:700 clamp(27px,3vw,38px)/1.12 var(--disp);letter-spacing:-.025em;margin:0;text-wrap:balance;transform:translateZ(30px)}
-.sub{font-size:15px;color:var(--muted);margin:0 0 14px;max-width:420px;transform:translateZ(20px)}
+.sub{font-size:15px;color:var(--muted);margin:10px 0 0;max-width:420px;transform:translateZ(20px)}
+.dock{display:flex;flex-direction:column;gap:8px;transform:translateZ(30px)}
+.dock-item{display:flex;align-items:center;gap:12px;padding:7px 12px 7px 7px;border-radius:13px;text-decoration:none;border:1px solid rgba(255,164,164,.22);background:rgba(255,241,238,.05);transition:border-color .2s,background .2s,transform .2s}
+.dock-item:hover{border-color:var(--blush);background:rgba(255,241,238,.12);transform:translateX(3px)}
+.dock-item img{width:54px;height:36px;object-fit:cover;border-radius:8px;flex:none;box-shadow:0 4px 12px rgba(5,10,40,.45)}
+.dock-item .dt{flex:1;min-width:0;line-height:1.25}
+.dock-item b{display:block;font:700 14px var(--disp);color:var(--ink)}
+.dock-item small{display:block;font:500 12px var(--sans);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dock-item .ar{color:var(--blush);font:600 14px var(--mono);transition:transform .2s}
+.dock-item:hover .ar{transform:translateX(3px);color:var(--ink)}
 .cta{display:flex;gap:10px;flex-wrap:wrap;transform:translateZ(40px)}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:8px 17px;border-radius:11px;font:600 14px var(--sans);text-decoration:none;color:var(--ink);transition:.2s;border:1px solid rgba(255,164,164,.35);background:rgba(255,241,238,.07);backdrop-filter:blur(8px)}
 .btn:hover{border-color:var(--blush);background:rgba(255,241,238,.14);transform:translateY(-2px)}
@@ -155,10 +164,13 @@ section{padding:44px 0 0}
 h2{font:700 clamp(22px,2.4vw,28px)/1.2 var(--disp);letter-spacing:-.02em;margin:0 0 16px}
 h3{font-family:var(--disp)}
 
-#featBox{display:grid;gap:16px}
-.feat{display:grid;grid-template-columns:1.1fr 1fr;overflow:hidden;min-height:250px}
-.feat .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block}
-.feat .img{position:relative;min-height:200px;margin:9px;border-radius:12px;background:#0b0618 center/cover no-repeat;box-shadow:inset 0 0 0 1px rgba(255,164,164,.25),0 18px 40px -16px rgba(5,10,40,.9);transform:translateZ(30px)}
+#featBox{display:grid;gap:18px}
+.feat{display:grid;grid-template-columns:1.1fr 1fr;overflow:hidden;min-height:250px;scroll-margin-top:76px}
+.feat .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.feat:hover .img img{transform:scale(1.03)}
+.feat .img{position:relative;min-height:200px;margin:9px;border-radius:12px;overflow:hidden;background:#0b0618 center/cover no-repeat;box-shadow:inset 0 0 0 1px rgba(255,164,164,.25),0 18px 40px -16px rgba(5,10,40,.9);transform:translateZ(30px)}
+.feat:nth-child(even) .img{order:2}
+.feat:nth-child(even) .tx{padding:20px 12px 18px 24px}
 .feat .tx{padding:20px 22px 18px 12px;display:flex;flex-direction:column;gap:8px}
 .num{font:500 12px var(--mono);color:var(--blush);letter-spacing:.1em}
 .feat h3{font:700 clamp(23px,2.4vw,29px)/1.15 var(--disp);letter-spacing:-.025em;margin:0}
@@ -167,7 +179,7 @@ h3{font-family:var(--disp)}
 .tags span{font:500 12px var(--mono);border:1px solid rgba(255,164,164,.3);border-radius:999px;padding:3px 11px;color:var(--ink);background:rgba(255,241,238,.05)}
 .tags .live{background:linear-gradient(135deg,var(--blush),var(--coral));border-color:transparent;color:var(--navy);font-weight:700}
 .go{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap;padding-top:8px}
-@media(max-width:820px){.feat{grid-template-columns:1fr}.feat .tx{padding:6px 18px 18px}}
+@media(max-width:820px){.feat{grid-template-columns:1fr}.feat:nth-child(even) .img{order:0}.feat .tx,.feat:nth-child(even) .tx{padding:6px 18px 18px}}
 
 .duo{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);column-gap:16px;row-gap:28px}
 .col{display:flex;flex-direction:column;min-width:0}
@@ -236,16 +248,14 @@ footer a:hover{text-decoration:underline}
     <div class="hl">
     <div class="htop">
       <img class="htile" src="img/logo.svg" alt="doepic.ai">
-      <div class="eyebrow"><i></i><span data-i="tag">Личная витрина проектов</span></div>
+      <div class="eyebrow"><i></i><span data-i="tag">doepic.ai · Open source</span></div>
     </div>
-    <h1><span data-i="h1a">Делаю штуки,</span> <span class="grad" data-i="h1b">которыми приятно пользоваться</span></h1>
+    <h1><span data-i="h1a">Приложения, игры</span> <span class="grad" data-i="h1b">и инструменты</span></h1>
+    <p class="sub" data-i="sub">Открытый код, офлайн и без трекеров.</p>
+    <div class="stats"><span><b id="mCount">3</b> <i data-i="m1" style="font-style:normal">проекта</i></span><span><b>5</b> <i data-i="m2" style="font-style:normal">платформ</i></span><span><b>0</b> <i data-i="m3" style="font-style:normal">трекеров</i></span></div>
     </div>
     <div class="hr">
-    <p class="sub" data-i="sub">Приложения, сервисы и эксперименты. Открытый код, без трекеров.</p>
-    <div class="cta">
-      <a class="btn p" href="#work"><span data-i="cta1">Смотреть проекты</span><svg viewBox="0 0 24 24"><path d="M12 4l-1.4 1.4 5.6 5.6H4v2h12.2l-5.6 5.6L12 20l8-8z"/></svg></a>
-    </div>
-    <div class="stats"><span><b id="mCount">2</b> <i data-i="m1" style="font-style:normal">проекта</i></span><span><b>5</b> <i data-i="m2" style="font-style:normal">платформ</i></span><span><b>0</b> <i data-i="m3" style="font-style:normal">трекеров</i></span></div>
+    <div class="dock" id="dock"></div>
     </div>
     <div class="social">
       <a class="so ig" href="https://www.instagram.com/doepic.ai" rel="me noopener" target="_blank"><span class="ic"><svg aria-hidden="true"><use href="#i-ig"/></svg></span><span class="tx"><b>Instagram</b><small>@doepic.ai</small></span></a>
@@ -257,7 +267,6 @@ footer a:hover{text-decoration:underline}
 </div></header>
 
 <section id="work"><div class="wrap">
-  <p class="k rv" data-i="k_w">Проекты</p><h2 class="rv" data-i="w_h">Избранное</h2>
   <div id="featBox"></div>
 </div></section>
 
@@ -286,16 +295,19 @@ footer a:hover{text-decoration:underline}
 /* ============ ПРОЕКТЫ: добавляйте сюда ============ */
 const PROJECTS=[
  {name:"Lanthro",year:"2026",image:"img/lanthro.webp",release:"doepicai/lanthro-site",
+  sub_ru:"Философия в 77 мини-играх",sub_en:"Philosophy in 77 mini-games",
   tags:["Philosophy","Mini-games","Wiki","Android"],
   ru:"Философия в 77 казуальных мини-играх: 20 залов от античности до XX века, Вики с 45 портретами мыслителей, Арсенал идей и открытый словарь.",
   en:"Philosophy in 77 casual mini-games: 20 halls from antiquity to the 20th century, a 45-thinker digital-painting Wiki, an Arsenal of ideas, and an open glossary.",
   links:[{ru:"Открыть сайт",en:"Open site",href:"https://lanthro.doepic.ai",primary:true}]},
  {name:"AybBen",year:"2026",image:"img/aybben.webp",release:"doepicai/aybben-site",
+  sub_ru:"Армянский язык в мини-играх",sub_en:"Armenian through mini-games",
   tags:["Armenian","Mini-games","Android","Windows","iOS"],
   ru:"Современный армянский в коротких мини-играх: алфавит Маштоца, живые слова и фразы, озвучка и словарь с повторениями. На русском и английском.",
   en:"Modern Armenian in short mini-games: Mashtots' alphabet, everyday words and phrases, audio and a spaced-repetition dictionary. In English and Russian.",
   links:[{ru:"Открыть сайт",en:"Open site",href:"https://aybben.doepic.ai",primary:true}]},
  {name:"Wokok Box",year:"2026",image:"img/wokok-box.webp",release:"arsenikt/WokokVPN-App",
+  sub_ru:"Свой VPN, туннели, деплой и Guard",sub_en:"Your VPN, tunnels, deploy & Guard",
   tags:["VPN","Tunnel","Deploy","Spy Check","Guard","Open source"],
   ru:"Бывший Wokok VPN. Свой VPN, туннели, деплой, проверка слежки и защита от мошенников в одном приложении. Ранний релиз: новые функции ещё проверяются.",
   en:"Formerly Wokok VPN. Your own VPN, tunnels, deploys, tracking checks and scam protection in one app. Early release: the new features are still being tested.",
@@ -303,15 +315,16 @@ const PROJECTS=[
 ];
 const FEEDS=[{name:"Lanthro",repo:"doepicai/lanthro-site"},{name:"AybBen",repo:"doepicai/aybben-site"},{name:"Wokok Box",repo:"arsenikt/WokokVPN-App"},{name:"Wokok для Chrome",en:"Wokok for Chrome",repo:"arsenikt/WokokVPN-Chrome"}];
 const I={
-ru:{nav_w:"Проекты",nav_u:"Новости",nav_c:"Связаться",tag:"Личная витрина проектов",h1a:"Делаю штуки,",h1b:"которыми приятно пользоваться",sub:"Приложения, сервисы и эксперименты. Открытый код, без трекеров.",cta1:"Смотреть проекты",m1:"проекта",m2:"платформ",m3:"трекеров",k_w:"Проекты",w_h:"Избранное",k_u:"Новости",u_h:"Последние релизы",k_c:"Контакты",c_h:"Связаться",foot:"Сделано с душой",up:"Наверх ↑",loading:"Загружаю…",none:"Релизов пока нет"},
-en:{nav_w:"Work",nav_u:"Updates",nav_c:"Contact",tag:"Personal project showcase",h1a:"I make things",h1b:"that feel good to use",sub:"Apps, services and experiments. Open source, no trackers.",cta1:"See projects",m1:"projects",m2:"platforms",m3:"trackers",k_w:"Work",w_h:"Selected",k_u:"Updates",u_h:"Latest releases",k_c:"Contact",c_h:"Get in touch",foot:"Made with heart",up:"Back to top ↑",loading:"Loading…",none:"No releases yet"}};
+ru:{nav_w:"Проекты",nav_u:"Новости",nav_c:"Связаться",tag:"doepic.ai · Open source",h1a:"Приложения, игры",h1b:"и инструменты",sub:"Открытый код, офлайн и без трекеров.",m1:"проекта",m2:"платформ",m3:"трекеров",k_u:"Новости",u_h:"Последние релизы",k_c:"Контакты",c_h:"Связаться",foot:"Сделано с душой",up:"Наверх ↑",loading:"Загружаю…",none:"Релизов пока нет"},
+en:{nav_w:"Work",nav_u:"Updates",nav_c:"Contact",tag:"doepic.ai · Open source",h1a:"Apps, games",h1b:"& tools",sub:"Open source, offline-ready, no trackers.",m1:"projects",m2:"platforms",m3:"trackers",k_u:"Updates",u_h:"Latest releases",k_c:"Contact",c_h:"Get in touch",foot:"Made with heart",up:"Back to top ↑",loading:"Loading…",none:"No releases yet"}};
 let L=(localStorage.getItem("lang")||(navigator.language||"ru")).startsWith("ru")?"ru":"en";
 const t=k=>I[L][k]??k;
 
 function renderWork(){
   document.querySelector("#mCount").textContent=PROJECTS.length;
+  document.querySelector("#dock").innerHTML=PROJECTS.map((f,i)=>`<a class="dock-item" href="#proj-${i}"><img src="${f.image}" alt="" width="54" height="36"><span class="dt"><b>${f.name}</b><small>${f["sub_"+L]}</small></span><span class="ar" aria-hidden="true">→</span></a>`).join("");
   const fb=document.querySelector("#featBox");
-  fb.innerHTML=PROJECTS.map((f,i)=>`<article class="feat glass tilt rv"><div class="img"><img src="${f.image}" alt="${f.name}" loading="lazy" decoding="async" width="1600" height="800"></div><div class="tx"><span class="num">${String(i+1).padStart(2,"0")} / ${f.year}</span><div class="tags" data-tags>${f.tags.map(x=>`<span>${x}</span>`).join("")}</div><h3>${f.name}</h3><p>${f[L]}</p><div class="go">${f.links.map(l=>`<a class="btn${l.primary?" p":""}" href="${l.href}">${l[L]}</a>`).join("")}</div></div></article>`).join("");
+  fb.innerHTML=PROJECTS.map((f,i)=>`<article id="proj-${i}" class="feat glass tilt rv"><div class="img"><img src="${f.image}" alt="${f.name}" loading="lazy" decoding="async" width="1600" height="800"></div><div class="tx"><span class="num">${String(i+1).padStart(2,"0")} / ${f.year}</span><div class="tags" data-tags>${f.tags.map(x=>`<span>${x}</span>`).join("")}</div><h3>${f.name}</h3><p>${f[L]}</p><div class="go">${f.links.map(l=>`<a class="btn${l.primary?" p":""}" href="${l.href}">${l[L]}</a>`).join("")}</div></div></article>`).join("");
   fb.querySelectorAll("article").forEach((box,i)=>{if(PROJECTS[i].release) badge(PROJECTS[i],box)});
   bindTilt(); reveal();
 }
