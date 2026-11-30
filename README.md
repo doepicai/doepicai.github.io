@@ -14,7 +14,7 @@ A static site with no build step and no third-party scripts, served by GitHub Pa
 
 ## Design
 
-Current: **Four Seasons Low-Poly**. A dawn city whose four seasons change as you scroll (spring → summer → autumn → winter): shore trees, colour grading and petals, fireflies, leaves and snow. Palette: `#051f39 #28225d #4a2480 #882f8f #c53a9d #e2648f #ff8e80 #ffa4a4`.
+Current: **Four Seasons Low-Poly**. A dawn city whose four seasons change as you scroll (spring → summer → autumn → winter): shore trees, colour grading and petals, fireflies, leaves and snow. The background is still: each season is painted once into its own canvas, and scrolling only cross-fades two neighbouring frames, so nothing is redrawn while you read. The animated version is in git history (commit `c7678ca`). Palette: `#051f39 #28225d #4a2480 #882f8f #c53a9d #e2648f #ff8e80 #ffa4a4`.
 
 The previous design, **Dawn City**, was 3D glass over layered scenery (sky, sun, three city layers, water, glass sprites).
 
@@ -30,7 +30,7 @@ To put it back on the site: `git checkout design-sunset-v2 -- index.html img/soc
 
 ## Artwork (Gemini, low-poly)
 
-The scene is light: CSS draws the sky and water, and the rest is 8 low-poly images generated with Gemini, about 400 KB in total (down from 3.6 MB). The first screen loads about 190 KB: sun, hills, two city layers and the spring shore. The other three shores load when the browser is idle.
+The scene is light: code draws the sky, water and falling nature, and the rest is 8 low-poly images generated with Gemini, about 400 KB in total (down from 3.6 MB). The first screen loads about 190 KB: sun, hills, two city layers and the spring shore. The other three shores load when the browser is idle.
 
 How artwork is produced (the standard path for any new image):
 
