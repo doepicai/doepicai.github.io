@@ -73,6 +73,7 @@ nav a.l:hover{color:var(--ink);background:rgba(255,241,238,.1)}
 .pill{font:600 13.5px var(--sans);text-decoration:none;color:var(--navy);background:linear-gradient(135deg,var(--blush),var(--coral));padding:5px 15px;border-radius:999px;box-shadow:0 8px 20px -8px rgba(255,142,128,.7),inset 0 1px 0 rgba(255,255,255,.6);transition:.2s}
 .pill:hover{transform:translateY(-1px)}
 @media(max-width:700px){nav a.l{display:none}}
+@media(max-width:360px){nav{padding:0 12px}}
 
 /* ================= hero ================= */
 .hero{min-height:min(calc(100vh - 345px),520px);min-height:min(calc(100svh - 345px),520px);display:flex;align-items:center;padding:68px 0 0}
@@ -166,6 +167,7 @@ h3{font-family:var(--disp)}
 .fi.empty{color:var(--muted);grid-template-columns:1fr}
 
 footer{padding:32px 0 18px;text-align:center;font:500 13px var(--mono);color:var(--muted)}
+.fl{display:flex;flex-wrap:wrap;justify-content:center;row-gap:4px;margin-top:8px}
 footer a{text-decoration:none;margin:0 10px;color:var(--blush)}
 footer a:hover{text-decoration:underline}
 
@@ -239,7 +241,7 @@ footer a:hover{text-decoration:underline}
 
 <footer><div class="wrap">
   © <span id="yr"></span> doepic.ai · <span data-i="foot">Сделано с душой</span><br>
-  <span style="display:inline-block;margin-top:8px"><a href="https://www.instagram.com/doepic.ai" rel="me noopener" target="_blank">Instagram</a><a href="https://github.com/doepicai">GitHub</a><a href="https://www.linkedin.com/in/arsenik/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://mythkey.doepic.ai">MythKey</a><a href="https://aybben.doepic.ai">AybBen</a><a href="https://lanthro.doepic.ai">Lanthro</a><a href="https://wokok.doepic.ai">Wokok Box</a><a href="#top" data-i="up">Наверх ↑</a></span>
+  <span class="fl"><a href="https://www.instagram.com/doepic.ai" rel="me noopener" target="_blank">Instagram</a><a href="https://github.com/doepicai">GitHub</a><a href="https://www.linkedin.com/in/arsenik/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://mythkey.doepic.ai">MythKey</a><a href="https://aybben.doepic.ai">AybBen</a><a href="https://lanthro.doepic.ai">Lanthro</a><a href="https://wokok.doepic.ai">Wokok Box</a><a href="#top" data-i="up">Наверх ↑</a></span>
 </div></footer>
 
 <script>
