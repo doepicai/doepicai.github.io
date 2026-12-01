@@ -46,4 +46,4 @@ Add an object to the `PROJECTS` array at the start of the script in `index.html`
 
 ## Logo
 
-`img/logo.svg` (icon), `favicon.svg`, `img/avatar.png` (square version for profile pictures) and `img/social.jpg` (link preview). The logo is shared by all designs.
+`img/logo.svg` (icon), `favicon.svg`, `img/avatar.png` (square version for profile pictures) and `img/social.jpg` (link preview). The logo is shared by all designs. After changing the hero texts, the project list or the scene, run `python tools/make_social.py` to re-render the preview, and bump `?v=` in the `og:image` tag so messengers fetch it again.
