@@ -6,8 +6,8 @@
 <title>doepic.ai — приложения, игры и инструменты</title>
 <meta name="description" content="doepic.ai — приложения, игры и инструменты. Открытый код, без трекеров.">
 <meta property="og:title" content="doepic.ai — приложения, игры и инструменты">
-<meta property="og:description" content="MythKey, Lanthro, AybBen и Wokok Box. Открытый код, без трекеров.">
-<meta property="og:image" content="https://doepic.ai/img/social.jpg?v=2">
+<meta property="og:description" content="Sutra, MythKey, Lanthro, AybBen и Wokok Box. Открытый код, без трекеров.">
+<meta property="og:image" content="https://doepic.ai/img/social.jpg?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://doepic.ai/">
@@ -243,12 +243,18 @@ footer a:hover{text-decoration:underline}
 
 <footer><div class="wrap">
   © <span id="yr"></span> doepic.ai · <span data-i="foot">Сделано с душой</span><br>
-  <span class="fl"><a href="https://www.instagram.com/doepic.ai" rel="me noopener" target="_blank">Instagram</a><a href="https://github.com/doepicai">GitHub</a><a href="https://www.linkedin.com/in/arsenik/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://mythkey.doepic.ai">MythKey</a><a href="https://aybben.doepic.ai">AybBen</a><a href="https://lanthro.doepic.ai">Lanthro</a><a href="https://wokok.doepic.ai">Wokok Box</a><a href="#top" data-i="up">Наверх ↑</a></span>
+  <span class="fl"><a href="https://www.instagram.com/doepic.ai" rel="me noopener" target="_blank">Instagram</a><a href="https://github.com/doepicai">GitHub</a><a href="https://www.linkedin.com/in/arsenik/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://sutra.doepic.ai">Sutra</a><a href="https://mythkey.doepic.ai">MythKey</a><a href="https://aybben.doepic.ai">AybBen</a><a href="https://lanthro.doepic.ai">Lanthro</a><a href="https://wokok.doepic.ai">Wokok Box</a><a href="#top" data-i="up">Наверх ↑</a></span>
 </div></footer>
 
 <script>
 /* ============ ПРОЕКТЫ: добавляйте сюда ============ */
 const PROJECTS=[
+ {name:"Sutra",year:"2026",image:"img/sutra.webp",release:"doepicai/sutra-site",
+  sub_ru:"Санскрит и мысль Индии",sub_en:"Sanskrit and Indian thought",
+  tags:["Sanskrit","Philosophy","Dioramas","Android","Windows"],
+  ru:"Санскрит с пали и хинди и мысль Индии от Упанишад до Амбедкара: река из 41 темы, живые диорамы, спектакли с музыкой и повторение слов. На русском и английском.",
+  en:"Sanskrit with Pali and Hindi, and Indian thought from the Upanishads to Ambedkar: a river of 41 topics, living dioramas, plays with music and word review. In English and Russian.",
+  links:[{ru:"Открыть сайт",en:"Open site",href:"https://sutra.doepic.ai",primary:true}]},
  {name:"MythKey",year:"2026",image:"img/mythkey.webp",release:"doepicai/mythkey-site",
   sub_ru:"Греческий и экзамены Кипра",sub_en:"Greek and the Cyprus exams",
   tags:["Greek","Mini-games","Exams","Android","Windows","iOS"],
@@ -274,9 +280,9 @@ const PROJECTS=[
   en:"Formerly Wokok VPN. Your own VPN, tunnels, deploys, tracking checks and scam protection in one app. Early release: the new features are still being tested.",
   links:[{ru:"Открыть сайт",en:"Open site",href:"https://wokok.doepic.ai",primary:true},{ru:"Код",en:"Code",href:"https://github.com/arsenikt/WokokVPN-App"}]}
 ];
-const FEEDS=[{name:"MythKey",repo:"doepicai/mythkey-site"},{name:"Lanthro",repo:"doepicai/lanthro-site"},{name:"AybBen",repo:"doepicai/aybben-site"},{name:"Wokok Box",repo:"arsenikt/WokokVPN-App"},{name:"Wokok для Chrome",en:"Wokok for Chrome",repo:"arsenikt/WokokVPN-Chrome"}];
+const FEEDS=[{name:"Sutra",repo:"doepicai/sutra-site"},{name:"MythKey",repo:"doepicai/mythkey-site"},{name:"Lanthro",repo:"doepicai/lanthro-site"},{name:"AybBen",repo:"doepicai/aybben-site"},{name:"Wokok Box",repo:"arsenikt/WokokVPN-App"},{name:"Wokok для Chrome",en:"Wokok for Chrome",repo:"arsenikt/WokokVPN-Chrome"}];
 const I={
-ru:{nav_w:"Проекты",nav_u:"Новости",nav_c:"Связаться",tag:"doepic.ai · Open source",h1a:"Приложения, игры",h1b:"и инструменты",sub:"Открытый код, офлайн и без трекеров.",m1:"проекта",m2:"платформ",m3:"трекеров",k_u:"Новости",u_h:"Последние релизы",k_c:"Контакты",c_h:"Связаться",foot:"Сделано с душой",up:"Наверх ↑",loading:"Загружаю…",none:"Релизов пока нет"},
+ru:{nav_w:"Проекты",nav_u:"Новости",nav_c:"Связаться",tag:"doepic.ai · Open source",h1a:"Приложения, игры",h1b:"и инструменты",sub:"Открытый код, офлайн и без трекеров.",m1:"проектов",m2:"платформ",m3:"трекеров",k_u:"Новости",u_h:"Последние релизы",k_c:"Контакты",c_h:"Связаться",foot:"Сделано с душой",up:"Наверх ↑",loading:"Загружаю…",none:"Релизов пока нет"},
 en:{nav_w:"Work",nav_u:"Updates",nav_c:"Contact",tag:"doepic.ai · Open source",h1a:"Apps, games",h1b:"& tools",sub:"Open source, offline-ready, no trackers.",m1:"projects",m2:"platforms",m3:"trackers",k_u:"Updates",u_h:"Latest releases",k_c:"Contact",c_h:"Get in touch",foot:"Made with heart",up:"Back to top ↑",loading:"Loading…",none:"No releases yet"}};
 let L=(localStorage.getItem("lang")||(navigator.language||"ru")).startsWith("ru")?"ru":"en";
 const t=k=>I[L][k]??k;
